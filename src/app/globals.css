@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-electric: #7b2cff;
+  --color-electric-dark: #5a12d9;
+  --color-neon: #c1ff00;
+  --color-midnight: #151515;
+  --color-ink-soft: #2a2a2a;
+  --color-cream: #f6f4ef;
+
+  --font-display: var(--font-unbounded), ui-rounded, system-ui, sans-serif;
+  --font-sans: var(--font-nunito), ui-rounded, system-ui, sans-serif;
+
+  --shadow-hard: 6px 6px 0 0 #151515;
+  --shadow-hard-lg: 10px 10px 0 0 #151515;
+  --shadow-hard-neon: 6px 6px 0 0 #c1ff00;
+
+  --animate-marquee: marquee 28s linear infinite;
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-cream text-midnight font-sans antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    @apply bg-neon text-midnight;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-electric);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  .on-dark :focus-visible,
+  .on-dark:focus-visible {
+    outline-color: var(--color-neon);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+    }
+  }
+}
+
+@utility font-display-tight {
+  font-family: var(--font-display);
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+}
+
+@utility stroke-text {
+  -webkit-text-stroke: 3px currentColor;
+  -webkit-text-fill-color: transparent;
+}

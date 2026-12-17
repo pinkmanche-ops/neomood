@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Placeholder illustration">
+  <ellipse cx="400" cy="676" rx="240" ry="26" fill="#151515" opacity=".18"/>
+  <g transform="">
+    <path d="M150 560 C150 330 260 225 400 225 C540 225 650 330 650 560 C650 625 560 655 400 655 C240 655 150 625 150 560 Z" fill="#C1FF00" stroke="#151515" stroke-width="14" stroke-linejoin="round"/>
+    <ellipse cx="270" cy="380" rx="34" ry="54" transform="rotate(28 270 380)" fill="#fff" opacity=".55"/>
+    
+      <path d="M372 262 C360 238 384 214 410 224 C436 236 428 270 402 268 C386 266 384 250 398 246" fill="none" stroke="#151515" stroke-width="12" stroke-linecap="round"/>
+      <path d="M222 410 C300 380 500 380 578 410 L572 478 C500 455 300 455 228 478 Z" fill="#151515"/>
+      <path d="M578 420 C620 410 650 430 668 470 M574 448 C610 452 630 480 636 510" fill="none" stroke="#151515" stroke-width="16" stroke-linecap="round"/>
+    <ellipse cx="340" cy="430" rx="19" ry="25" fill="#fff"/><circle cx="346" cy="422" r="7" fill="#151515"/><ellipse cx="460" cy="430" rx="19" ry="25" fill="#fff"/><circle cx="466" cy="422" r="7" fill="#151515"/><ellipse cx="288" cy="482" rx="26" ry="14" fill="#FF8FB1" opacity=".7"/><ellipse cx="512" cy="482" rx="26" ry="14" fill="#FF8FB1" opacity=".7"/><path d="M352 508 Q400 560 448 502" fill="none" stroke="#151515" stroke-width="12" stroke-linecap="round"/><path d="M420 521 l6 22 l14 -10" fill="#fff" stroke="#151515" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <text x="400" y="770" text-anchor="middle" font-family="monospace" font-size="18" fill="#151515" opacity=".35">PLACEHOLDER ART — REPLACE WITH PHOTO</text>
+</svg>
