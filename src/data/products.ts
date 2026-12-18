@@ -200,7 +200,7 @@ export const PRODUCTS: Product[] = [
         id: "classic",
         name: "Classic",
         swatch: "#D9B23A",
-        stock: 30, // ← set to 0 to show SOLD OUT everywhere
+        stock: 0, // ← set to 0 to show SOLD OUT everywhere
         images: ["/products/golden-flex/main-1.webp", "/products/bao-gang/group.webp"],
       },
     ],
